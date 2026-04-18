@@ -1,0 +1,20 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9a03d5b2-d250-4302-be4b-27226275e86a")
+	(paper "A4")
+	(title_block
+		(title "Door and Window Sensor")
+		(date "2026-04-19")
+		(company "Moxley Jentara")
+		(comment 1 "Designed by Moxley Jentara in Jakarta")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
